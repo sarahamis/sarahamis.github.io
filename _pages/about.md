@@ -16,7 +16,7 @@ I lead the <a href="https://sarahamis.github.io/group/">Artificial Intelligence 
 </p>
 
 <p>
-I previously worked as a postdoctoral researcher at the University of St Andrews (Scotland), Tampere University (Finland), and the University of Jyväskylä (Finland). I hold a PhD in Mathematics from Swansea University (Wales) awarded in 2020.
+I previously worked as a postdoctoral researcher at the University of St Andrews (Scotland), Tampere University (Finland), and the University of Jyväskylä (Finland). I hold a PhD in Mathematics from Swansea University (Wales), awarded in 2020.
 </p>
 
 ## *News*
